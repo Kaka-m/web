@@ -1,0 +1,69 @@
+h1 {
+    color: black;
+    font-size: 2.5em;
+    text-align: center;
+    margin-top: 20px;
+}
+p {
+    color: rgb(17, 17, 17);
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin: 15px 20px;
+    text-align: center;
+}
+h2 {
+    color: rgb(7, 7, 7);
+    font-size: 1.8em;
+    margin-top: 30px;
+}
+header{
+    background-image: url(../PNG\ dos\ times/MRV.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 220px;
+}
+h3 {
+    color: rgb(18, 18, 18);
+    font-size: 1.5em;
+    margin-top: 25px;
+    text-align: center;
+}
+img{
+    aspect-ratio: 3/2;
+    width: 15%;
+    display: block;
+    margin: 0 auto;
+    
+
+}
+.logo-clube {
+    width: 8%;
+    aspect-ratio: 3/2;
+    display: block;
+    margin-left: 0;
+    object-fit: contain;
+    
+}
+.descricao {
+    color: rgb(50, 50, 50);
+    font-size: 1.1em;
+    margin: 10px 20px;
+    text-align: left;
+}
+body{
+    background-color: aliceblue;
+}
+button{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: Poppins, sans-serif;
+
+}
+.Estádio{
+    list-style: none;
+}

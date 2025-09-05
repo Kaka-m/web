@@ -1,0 +1,44 @@
+h1 {
+    color: #c8102e;
+    text-align: center;
+}
+img{
+    aspect-ratio: 3/2;
+    width: 15%;
+    display: block;
+    margin: 0 auto;
+    
+
+}
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+div{
+    
+    padding: 20px;
+    
+    
+}
+.logo-clube {
+    width: 8%;
+    aspect-ratio: 3/2;
+    display: block;
+    margin-left: 0;
+    object-fit: contain;
+}
+
+ul {
+  list-style: none;
+}
+.titulo {
+    list-style-type: circle
+}
+body{
+    background-image: url(../PNG\ dos\ times/MORUMBI.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+

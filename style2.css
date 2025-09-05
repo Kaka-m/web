@@ -1,0 +1,52 @@
+h1{
+    font-family: 'Poppins', sans-serif;
+    color: red;
+    text-align: center;
+    text-transform: uppercase;
+}
+img{
+    aspect-ratio: 3/2;
+    width: 15%;
+    display: block;
+    margin: 0 auto;
+}
+body{
+    background-image: url(../PNG\ dos\ times/IlhaDoRetiro.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+p{
+    font-family: "Poppins", sans-serif;
+    color: black;
+    text-align: left;
+} 
+ul{
+    list-style: none;
+    
+}
+h2{
+    color: red;
+    font-family: "Poppins", sans-serif;
+    text-transform: uppercase;
+    
+}
+.logo-clube {
+    width: 8%;
+    aspect-ratio: 3/2;
+    display: block;
+    margin-left: 0;
+    object-fit: contain;
+    
+}
+div {
+    padding: 20px;
+}
+h3{
+    color: red;
+    font-family: "Poppins", sans-serif;
+}.titulo {
+    list-style-type: circle;
+}.idolos {
+    list-style-type: square;
+}
